@@ -1,3 +1,3 @@
 [submodule "lib/vscode"]
 	path = lib/vscode
-	url = https://github.com/microsoft/vscode
+	url = https://github.com/3astW1nd/vscode-continue.git
